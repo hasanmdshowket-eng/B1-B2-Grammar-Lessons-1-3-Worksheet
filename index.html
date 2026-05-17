@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes">
+    <title>C1 Advanced Grammar Worksheet | Gradable Adj. · British vs American · Capitals & Apostrophes</title>
+    <style>
+        :root {
+            --parchment: #fefcf5;
+            --ink: #2d281c;
+            --gold: #b0976a;
+            --deep-green: #3a4a2f;
+            --accent-red: #b33a3a;
+            --light-gold: #e8dcc8;
+            --border-soft: #dac9a8;
+            --table-header: #e5d5b9;
+            --shadow-card: 0 4px 12px rgba(0, 0, 0, 0.06);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            background: linear-gradient(160deg, #f4efe4 0%, #e0d4bb 100%);
+            padding: 25px 15px;
+            display: flex;
+            justify-content: center;
+            color: var(--ink);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        .worksheet-container {
+            max-width: 1050px;
+            width: 100%;
+            background: var(--parchment);
+            border-radius: 36px;
+            box-shadow: 0 20px 45px rgba(0, 0, 0, 0.14), 0 6px 16px rgba(176, 151, 106, 0.25);
+            padding: 40px 35px;
+            border: 2px solid #cfbc93;
+            position: relative;
+        }
+
+        /* HEADER */
+        .worksheet-header {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        .worksheet-header h1 {
+            font-size: 2.3rem;
+            font-weight: 700;
+            color: #3a2f1e;
+            border-bottom: 3px double var(--gold);
+            padding-bottom: 10px;
+            margin-bottom: 6px;
+            letter-spacing: 0.4px;
+        }
+        .worksheet-header .subtitle {
+            font-size: 1.1rem;
+            font-style: italic;
+            color: #5b4c33;
+            margin-bottom: 4px;
+        }
+        .thai-subtitle {
+            font-size: 1rem;
+            color: #6b5a3e;
+            margin-bottom: 18px;
+        }
+
+        /* STUDENT INFO ROW */
+        .student-info-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+            justify-content: space-between;
+            background: #faf6ec;
+            border: 1px solid var(--border-soft);
+            border-radius: 16px;
+            padding: 16px 22px;
+            margin-bottom: 20px;
+            font-weight: bold;
+            font-size: 1.05rem;
+            box-shadow: var(--shadow-card);
+        }
+        .student-info-row span {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            white-space: nowrap;
+        }
+        .student-info-row .underline {
+            display: inline-block;
+            min-width: 130px;
+            border-bottom: 2px dashed #a09070;
+            margin: 0 6px;
+        }
+        .score-box {
+            background: #e5d5b9;
+            border-radius: 20px;
+            padding: 5px 16px;
+            font-weight: bold;
+            color: #3a2f1e;
+        }
+
+        /* TIMER */
+        .timer-bar {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            background: linear-gradient(135deg, #3b4a2a, #222e19);
+            color: #faf3e4;
+            border-radius: 50px;
+            padding: 12px 28px;
+            margin-bottom: 22px;
+            font-size: 1.4rem;
+            font-weight: bold;
+            border: 2px solid #b59b63;
+            flex-wrap: wrap;
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
+        }
+        .timer-bar button {
+            font-family: 'Times New Roman', Times, serif;
+            background: var(--gold);
+            border: none;
+            color: #fff;
+            font-size: 1rem;
+            font-weight: bold;
+            padding: 10px 22px;
+            border-radius: 30px;
+            cursor: pointer;
+            background: linear-gradient(to bottom, #c9aa7a, #9e845b);
+            border: 1px solid #7d6846;
+            letter-spacing: 0.5px;
+            transition: 0.2s;
+        }
+        .timer-bar button:hover:not(:disabled) {
+            background: linear-gradient(to bottom, #d9ba8a, #b29764);
+        }
+        .timer-bar button:disabled {
+            opacity: 0.55;
+            cursor: not-allowed;
+        }
+
+        /* DATA REFERENCES */
+        .data-reference-section {
+            margin-bottom: 24px;
+        }
+        .data-reference-section h3 {
+            font-size: 1.25rem;
+            color: #3a2f1e;
+            border-left: 8px solid var(--gold);
+            padding-left: 14px;
+            margin: 18px 0 10px;
+            background: linear-gradient(to right, #f4eadb, transparent);
+        }
+        .ref-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 8px 0 16px;
+            background: #fffef9;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--shadow-card);
+            border: 1px solid var(--border-soft);
+            font-size: 0.95rem;
+        }
+        .ref-table th {
+            background: var(--table-header);
+            color: #2e2b1f;
+            font-weight: bold;
+            padding: 10px 8px;
+            text-align: left;
+            border-bottom: 2px solid var(--gold);
+            font-size: 0.9rem;
+        }
+        .ref-table td {
+            padding: 8px;
+            border-bottom: 1px solid #e5d9c4;
+            vertical-align: top;
+        }
+        .ref-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        /* SECTIONS */
+        .section-heading {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #3a2f1e;
+            margin: 28px 0 14px;
+            border-bottom: 2px solid var(--gold);
+            padding-bottom: 6px;
+        }
+        .instructions {
+            background: #faf5e9;
+            border-left: 5px solid var(--gold);
+            padding: 12px 18px;
+            border-radius: 8px;
+            margin-bottom: 18px;
+            font-style: italic;
+            font-size: 0.95rem;
+        }
+
+        /* QUESTION TABLES */
+        .question-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0 20px;
+            background: #fffef9;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--shadow-card);
+            border: 1px solid var(--border-soft);
+            font-size: 0.92rem;
+        }
+        .question-table th {
+            background: var(--table-header);
+            padding: 10px 6px;
+            border-bottom: 2px solid var(--gold);
+            font-size: 0.85rem;
+            text-align: center;
+        }
+        .question-table td {
+            padding: 8px 6px;
+            border-bottom: 1px solid #e5d9c4;
+            vertical-align: middle;
+        }
+        .question-table tr:last-child td {
+            border-bottom: none;
+        }
+        .question-table input[type="radio"] {
+            margin: 0 3px;
+            transform: scale(1.15);
+            accent-color: var(--gold);
+        }
+        .mc-options {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+        }
+        .mc-options label {
+            cursor: pointer;
+            padding: 3px 8px;
+            border-radius: 6px;
+            transition: background 0.15s;
+            white-space: nowrap;
+            font-size: 0.9rem;
+        }
+        .mc-options label:hover {
+            background: #f0e6d2;
+        }
+        .answer-col {
+            text-align: center;
+            font-weight: bold;
+            min-width: 70px;
+        }
+        .short-answer-input {
+            width: 100%;
+            max-width: 180px;
+            padding: 8px 10px;
+            border-radius: 8px;
+            border: 1px solid var(--border-soft);
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 0.95rem;
+            text-align: center;
+            background: #fefcf5;
+        }
+        .short-answer-input:focus {
+            outline: 2px solid var(--gold);
+            border-color: var(--gold);
+        }
+
+        /* REFLECTION */
+        .reflection-box {
+            background: #fdf8ed;
+            border: 2px dashed var(--gold);
+            border-radius: 16px;
+            padding: 18px 22px;
+            margin: 22px 0;
+        }
+        .reflection-box h4 {
+            margin-bottom: 8px;
+            color: #3a2f1e;
+        }
+        .reflection-box textarea {
+            width: 100%;
+            height: 80px;
+            border-radius: 10px;
+            border: 1px solid var(--border-soft);
+            padding: 10px;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 0.95rem;
+            resize: vertical;
+            background: #fffef9;
+        }
+
+        /* SUBMIT & DOWNLOAD */
+        .action-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+            align-items: center;
+            justify-content: space-between;
+            margin-top: 20px;
+        }
+        .btn-primary {
+            font-family: 'Times New Roman', Times, serif;
+            background: linear-gradient(to bottom, #c9aa7a, #9e845b);
+            border: 1px solid #7d6846;
+            color: #fff;
+            font-size: 1.1rem;
+            font-weight: bold;
+            padding: 14px 30px;
+            border-radius: 36px;
+            cursor: pointer;
+            letter-spacing: 0.6px;
+            box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+            transition: 0.2s;
+        }
+        .btn-primary:hover:not(:disabled) {
+            background: linear-gradient(to bottom, #d9ba8a, #b29764);
+        }
+        .btn-primary:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+        .btn-download {
+            background: linear-gradient(135deg, #496033, #2b3a1c);
+            border-color: #1f2e13;
+            font-size: 1.1rem;
+            padding: 14px 28px;
+        }
+        .feedback-msg {
+            font-weight: bold;
+            font-size: 1.2rem;
+            color: #3a2f1e;
+            text-align: center;
+        }
+        .end-note {
+            text-align: center;
+            margin-top: 20px;
+            font-style: italic;
+            color: #5b4c33;
+            font-size: 1rem;
+        }
+        .hidden {
+            display: none;
+        }
+
+        @media (max-width: 700px) {
+            .worksheet-container {
+                padding: 20px 12px;
+            }
+            .worksheet-header h1 {
+                font-size: 1.7rem;
+            }
+            .ref-table,
+            .question-table {
+                font-size: 0.78rem;
+            }
+            .mc-options {
+                gap: 3px;
+            }
+            .mc-options label {
+                font-size: 0.75rem;
+                padding: 2px 4px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="worksheet-container" id="worksheet">
+        <!-- HEADER -->
+        <div class="worksheet-header">
+            <h1>📝 C1 ADVANCED GRAMMAR WORKSHEET</h1>
+            <div class="subtitle">Gradable & Non‑gradable Adjectives · British vs American English · Capital Letters & Apostrophes</div>
+            <div class="thai-subtitle">คำคุณศัพท์บอกระดับได้/ไม่ได้ · ภาษาอังกฤษแบบบริติชและอเมริกัน · ตัวพิมพ์ใหญ่และอะพอสทรอฟี</div>
+        </div>
+
+        <!-- STUDENT INFO -->
+        <div class="student-info-row">
+            <span>Name / ชื่อ: <span class="underline" contenteditable="true"></span></span>
+            <span>Class / ชั้น: <span class="underline" contenteditable="true"></span></span>
+            <span>Date / วันที่: <span class="underline" contenteditable="true"></span></span>
+            <span class="score-box">Score / คะแนน: <span id="liveScore">_____</span> / 50</span>
+        </div>
+
+        <!-- TIMER -->
+        <div class="timer-bar">
+            <span>⏳</span>
+            <span id="timerDisplay">20:00</span>
+            <button id="startTimerBtn" onclick="startTimer()">▶ Start 20‑min Timer</button>
+        </div>
+
+        <!-- INSTRUCTIONS -->
+        <div class="instructions">
+            📋 <strong>INSTRUCTIONS:</strong> Read each question carefully. <strong>Section A</strong> = 20 Multiple‑Choice Questions (1 mark each). <strong>Section B</strong> = 10 Short‑Answer Questions — answer in <strong>ONE or TWO words only</strong> (3 marks each). Refer to the grammar data reference tables provided below. <strong>Total: 50 marks + 1 bonus reflection.</strong>
+        </div>
+
+        <!-- ==================== DATA REFERENCES ==================== -->
+        <div class="data-reference-section">
+            <h3>📊 DATA REFERENCE 1 — Gradable vs Non‑gradable Adjective Modifiers</h3>
+            <table class="ref-table">
+                <tr><th>Adjective Type</th><th>Can use "very"?</th><th>Approved Modifiers</th><th>Examples</th><th>Key Rule</th></tr>
+                <tr><td><strong>Gradable</strong></td><td>✅ Yes</td><td>a little, a bit, pretty, quite, really, very, extremely</td><td>very cold, extremely tired, pretty funny</td><td>Quality can go up or down — like a volume dial.</td></tr>
+                <tr><td><strong>Absolute</strong></td><td>❌ No</td><td>absolutely, totally, completely</td><td>absolutely perfect, completely finished, totally dead</td><td>100% or 0% — no middle ground.</td></tr>
+                <tr><td><strong>Extreme</strong></td><td>❌ No</td><td>absolutely, really</td><td>absolutely freezing, really amazing, absolutely exhausted</td><td>Already contains "very" in its meaning.</td></tr>
+            </table>
+        </div>
+
+        <div class="data-reference-section">
+            <h3>📊 DATA REFERENCE 2 — British 🇬🇧 vs American 🇺🇸 English: Key Differences</h3>
+            <table class="ref-table">
+                <tr><th>Grammar Point</th><th>British English</th><th>American English</th><th>Note</th></tr>
+                <tr><td>Present Perfect with <em>just/yet/already</em></td><td>I've just eaten. / Have you finished yet?</td><td>I just ate. / Did you finish yet?</td><td>American often uses past simple.</td></tr>
+                <tr><td>Past participle of <em>get</em></td><td>got (He's got very tall.)</td><td>gotten (He's gotten very tall.)</td><td>BUT: both use <em>have got</em> for possession.</td></tr>
+                <tr><td>Collective nouns (team, family)</td><td>My team <strong>are/is</strong> winning.</td><td>My team <strong>is</strong> winning.</td><td>Police is always plural in both.</td></tr>
+                <tr><td><em>have/take</em> (shower, break)</td><td>have/take a shower</td><td>take a shower</td><td>American uses only <em>take</em>.</td></tr>
+                <tr><td><em>shall</em> for offers</td><td>Shall I open the window?</td><td>Can/Should I open the window?</td><td><em>Shall</em> is rare in American English.</td></tr>
+            </table>
+        </div>
+
+        <div class="data-reference-section">
+            <h3>📊 DATA REFERENCE 3 — Capital Letters & Apostrophe Rules</h3>
+            <table class="ref-table">
+                <tr><th>Rule Category</th><th>Capitalize?</th><th>Examples</th><th>Common Mistakes</th></tr>
+                <tr><td>Days, months, holidays</td><td>✅ Yes</td><td>Monday, July, Christmas</td><td>❌ summer, winter (seasons — NO capital)</td></tr>
+                <tr><td>People, places, planets</td><td>✅ Yes</td><td>Maria, Bangkok, Earth, Asia</td><td>❌ earth (soil) vs. Earth (planet)</td></tr>
+                <tr><td>Languages, nationalities, religions</td><td>✅ Yes</td><td>English, Thai, Buddhism, Muslim</td><td>❌ I speak english.</td></tr>
+                <tr><td>Job titles before names</td><td>✅ Yes</td><td>President Obama, Dr. Smith</td><td>❌ The president lives here. (no name → lowercase)</td></tr>
+                <tr><td>Apostrophe: Contractions</td><td>—</td><td>it's = it is/has; don't, can't, won't</td><td>❌ its (possessive) vs. it's (contraction)</td></tr>
+                <tr><td>Apostrophe: Possession</td><td>—</td><td>Jane's bag, parents' house, children's books</td><td>❌ friend's (1) vs. friends' (2+)</td></tr>
+            </table>
+        </div>
+
+        <!-- ==================== SECTION A — MCQs ==================== -->
+        <div class="section-heading">SECTION A — MULTIPLE CHOICE QUESTIONS (20 × 1 mark = 20 marks)</div>
+        <p style="margin-bottom:10px;"><em>Circle or select the letter (A, B, C, or D) of the correct answer.</em></p>
+        <table class="question-table" id="mcqTable">
+            <tr><th>#</th><th>Question</th><th>A</th><th>B</th><th>C</th><th>D</th><th>Answer</th></tr>
+            <!-- MCQs inserted by JS -->
+        </table>
+
+        <!-- ==================== SECTION B — SHORT ANSWER ==================== -->
+        <div class="section-heading">SECTION B — SHORT ANSWER QUESTIONS (10 × 3 marks = 30 marks)</div>
+        <p style="margin-bottom:10px;"><em>Answer each question using <strong>ONE or TWO words ONLY</strong>. Write your answer clearly.</em></p>
+        <table class="question-table" id="shortAnswerTable">
+            <tr><th>#</th><th>Question</th><th>Your Answer (1–2 words)</th></tr>
+            <!-- Short answer rows inserted by JS -->
+        </table>
+
+        <!-- ==================== BONUS REFLECTION ==================== -->
+        <div class="reflection-box">
+            <h4>💡 ANALYTICAL REFLECTION (Bonus — Discuss with your teacher)</h4>
+            <p>Why might it be confusing for a Thai learner to decide between <em>"very perfect"</em> and <em>"absolutely perfect"</em>? Based on what you learned about gradable and non‑gradable adjectives, explain the grammar rule that solves this confusion. Suggest ONE memory trick that could help a friend remember the difference.</p>
+            <textarea id="reflectionAnswer" placeholder="Write your reflection here..."></textarea>
+        </div>
+
+        <!-- ==================== ACTION ROW ==================== -->
+        <div class="action-row">
+            <button id="submitBtn" class="btn-primary" onclick="submitWorksheet()" disabled>✅ Submit Worksheet</button>
+            <span id="feedbackMsg" class="feedback-msg"></span>
+            <button id="downloadBtn" class="btn-primary btn-download hidden" onclick="downloadReport()">📥 Download Grading Report (.doc)</button>
+        </div>
+        <div class="end-note">✏️ END OF WORKSHEET — Good luck! / โชคดี! &nbsp; | &nbsp; Total: 50 marks + 1 bonus reflection</div>
+    </div>
+
+    <script>
+        (function() {
+            // ========== QUESTION DATA ==========
+            const mcqQuestions = [
+                { q: "Which modifier is NOT used with gradable adjectives?", a: "extremely", b: "totally", c: "very", d: "a bit", ans: "B", topic: "Gradable Adjectives" },
+                { q: "Choose the correct sentence:", a: "The movie was very amazing.", b: "The movie was absolutely amazing.", c: "The movie was a bit amazing.",
+                    d: "The movie was completely amazing.", ans: "B", topic: "Extreme Adjectives" },
+                { q: "Which adjective is gradable?", a: "perfect", b: "boiling", c: "interesting", d: "dead", ans: "C", topic: "Gradable Adjectives" },
+                { q: "Complete: 'It's absolutely ________ outside.'", a: "cold", b: "freezing", c: "chilly", d: "cool", ans: "B",
+                    topic: "Extreme Adjectives" },
+                { q: "Which sentence is INCORRECT?", a: "She was quite angry.", b: "The food was absolutely delicious.", c: "I'm a bit exhausted.",
+                    d: "He's completely finished.", ans: "C", topic: "Extreme Adjectives" },
+                { q: "According to the 'very test,' if 'very + adjective' works, the adjective is:", a: "absolute", b: "extreme", c: "gradable",
+                    d: "non-gradable", ans: "C", topic: "The 'Very' Test" },
+                { q: "Which modifier works with BOTH gradable and extreme adjectives?", a: "extremely", b: "absolutely", c: "very", d: "really",
+                    ans: "D", topic: "Modifier Flexibility" },
+                { q: "British: 'Have you finished your homework yet?' American equivalent:", a: "Did you finish your homework yet?",
+                    b: "Have you finish your homework yet?", c: "Did you finished your homework yet?",
+                d: "You finished your homework yet?", ans: "A", topic: "British vs American: Present Perfect/Past" },
+                { q: "American English: 'She has ________ a new job.' (acquired)", a: "got", b: "gotten", c: "get", d: "gets", ans: "B",
+                    topic: "British vs American: got/gotten" },
+                { q: "In American English, 'My family ________ going on vacation.'", a: "are", b: "is", c: "were", d: "have", ans: "B",
+                    topic: "British vs American: Collective Nouns" },
+                { q: "British: 'Shall we go to the cinema?' American:", a: "Should we go to the cinema?", b: "Will we go to the cinema?",
+                    c: "Do we go to the cinema?", d: "Must we go to the cinema?", ans: "A", topic: "British vs American: shall" },
+                { q: "Which sentence is typical British usage?", a: "I just ate.", b: "I've just eaten.", c: "I've just ate.",
+                    d: "I just eaten.", ans: "B", topic: "British vs American: Present Perfect" },
+                { q: "Both British and American English use 'have got' for:", a: "acquiring something", b: "possession/obligation",
+                    c: "movement", d: "cooking", ans: "B", topic: "British vs American: have got" },
+                { q: "Choose the correctly capitalized sentence:", a: "My birthday is in july.", b: "I love Christmas and Easter.",
+                    c: "She speaks french.", d: "The president lives in the white house.", ans: "B",
+                topic: "Capital Letters: Months/Holidays" },
+                { q: "Which apostrophe use is correct?", a: "Its a lovely day.", b: "The dog wagged it's tail.", c: "It's been a long day.",
+                    d: "The cat licked its' paws.", ans: "C", topic: "Apostrophes: it's vs its" },
+                { q: "Possessive: 'This is ________ car.' (one friend named James)", a: "James' car", b: "James's car", c: "James car",
+                    d: "Jame's car", ans: "B", topic: "Apostrophes: Possession (singular ending s)" },
+                { q: "'My parents' house' means:", a: "house of one parent", b: "house of two parents", c: "house of a child", d: "none",
+                    ans: "B", topic: "Apostrophes: Plural Possession" },
+                { q: "Which country's English uses 'take a shower' exclusively?", a: "British", b: "American", c: "Australian",
+                    d: "Canadian", ans: "B", topic: "British vs American: have/take" },
+                { q: "Identify the error: 'Its raining outside, so dont forget your umbrella.'", a: "Its → It's only",
+                    b: "dont → don't only", c: "both Its→It's and dont→don't", d: "no error", ans: "C",
+                    topic: "Apostrophes: Contractions" },
+                { q: "Which sentence uses a capital letter incorrectly?", a: "We visited the Eiffel Tower in Paris.",
+                    b: "I read 'War and Peace'.", c: "Dr. Smith is here.", d: "I love Spring.", ans: "D",
+                topic: "Capital Letters: Seasons" }
+            ];
+
+            const shortAnswerQuestions = [
+                { q: "Name ONE absolute adjective from the lesson.", ans: ["perfect", "dead", "finished", "impossible",
+                        "necessary", "ruined", "destroyed", "free", "acceptable", "unacceptable"
+                    ], topic: "Absolute Adjectives" },
+                { q: "Name ONE extreme adjective that means 'very hot'.", ans: ["boiling"], topic: "Extreme Adjectives" },
+                { q: "What modifier works with both gradable and extreme adjectives?", ans: ["really"],
+                topic: "Modifier Flexibility" },
+                { q: "British past participle of 'get' (for changes).", ans: ["got"], topic: "British vs American: got" },
+                { q: "American past participle of 'get' (for changes).", ans: ["gotten"], topic: "British vs American: gotten" },
+                { q: "Which verb does American English use exclusively with 'shower' and 'break'?", ans: ["take"],
+                    topic: "British vs American: have/take" },
+                { q: "What does 'it's' stand for? (give one)", ans: ["it is", "it has"], topic: "Apostrophes: Contractions" },
+                { q: "Possessive form of 'children' (as in 'the toys of the children').", ans: ["children's"],
+                    topic: "Apostrophes: Possession" },
+                { q: "Are seasons capitalized in English? (Yes or No)", ans: ["no"], topic: "Capital Letters: Seasons" },
+                { q: "By what year does Thailand aim to reach carbon neutrality? (per general knowledge — answer accepted: 2050)",
+                    ans: ["2050"], topic: "General Knowledge / Cross-reference" }
+            ];
+
+            // ========== RENDER MCQs ==========
+            const mcqTable = document.getElementById('mcqTable');
+            let mcqHTML = '';
+            mcqQuestions.forEach((q, i) => {
+                mcqHTML += `<tr>
+          <td style="text-align:center;font-weight:bold;">${i+1}</td>
+          <td>${q.q}</td>
+          <td style="text-align:center;">A) ${q.a}</td>
+          <td style="text-align:center;">B) ${q.b}</td>
+          <td style="text-align:center;">C) ${q.c}</td>
+          <td style="text-align:center;">D) ${q.d}</td>
+          <td class="answer-col">
+            <div class="mc-options">
+              <label><input type="radio" name="mcq${i}" value="A" onchange="updateLiveScore()">A</label>
+              <label><input type="radio" name="mcq${i}" value="B" onchange="updateLiveScore()">B</label>
+              <label><input type="radio" name="mcq${i}" value="C" onchange="updateLiveScore()">C</label>
+              <label><input type="radio" name="mcq${i}" value="D" onchange="updateLiveScore()">D</label>
+            </div>
+          </td>
+        </tr>`;
+            });
+            mcqTable.innerHTML += mcqHTML;
+
+            // ========== RENDER SHORT ANSWER ==========
+            const shortAnswerTable = document.getElementById('shortAnswerTable');
+            let saHTML = '';
+            shortAnswerQuestions.forEach((q, i) => {
+                saHTML += `<tr>
+          <td style="text-align:center;font-weight:bold;">${i+21}</td>
+          <td>${q.q}</td>
+          <td style="text-align:center;"><input type="text" class="short-answer-input" id="sa${i}" placeholder="1–2 words" oninput="updateLiveScore()"></td>
+        </tr>`;
+            });
+            shortAnswerTable.innerHTML += saHTML;
+
+            // ========== TIMER ==========
+            const timerDisplay = document.getElementById('timerDisplay');
+            const startBtn = document.getElementById('startTimerBtn');
+            const submitBtn = document.getElementById('submitBtn');
+            const feedbackMsg = document.getElementById('feedbackMsg');
+            const downloadBtn = document.getElementById('downloadBtn');
+            let timerSeconds = 20 * 60;
+            let timerInterval = null;
+            let timerActive = false;
+            let worksheetSubmitted = false;
+
+            function updateTimerDisplay() {
+                const m = Math.floor(timerSeconds / 60);
+                const s = timerSeconds % 60;
+                timerDisplay.textContent = `${m.toString().padStart(2,'0')}:${s.toString().padStart(2,'0')}`;
+            }
+
+            function stopTimer() {
+                if (timerInterval) clearInterval(timerInterval);
+                timerActive = false;
+            }
+
+            function autoSubmit() {
+                if (!worksheetSubmitted) {
+                    alert("⏰ Time's up! Your worksheet will be submitted automatically.");
+                    submitWorksheet();
+                }
+            }
+
+            window.startTimer = function() {
+                if (timerActive) { stopTimer();
+                    timerSeconds = 20 * 60; }
+                updateTimerDisplay();
+                timerActive = true;
+                startBtn.disabled = true;
+                startBtn.textContent = "⏳ In progress...";
+                submitBtn.disabled = false;
+                timerInterval = setInterval(() => {
+                    if (timerSeconds <= 0) {
+                        stopTimer();
+                        timerDisplay.textContent = "00:00";
+                        autoSubmit();
+                    } else {
+                        timerSeconds--;
+                        updateTimerDisplay();
+                    }
+                }, 1000);
+            };
+
+            // ========== LIVE SCORE UPDATE ==========
+            window.updateLiveScore = function() {
+                if (worksheetSubmitted) return;
+                let mcqScore = 0;
+                mcqQuestions.forEach((q, i) => {
+                    const selected = document.querySelector(`input[name="mcq${i}"]:checked`);
+                    if (selected && selected.value === q.ans) mcqScore++;
+                });
+                let saScore = 0;
+                shortAnswerQuestions.forEach((q, i) => {
+                    const input = document.getElementById(`sa${i}`);
+                    if (input && input.value.trim()) {
+                        const userAns = input.value.trim().toLowerCase();
+                        const accepted = q.ans.map(a => a.toLowerCase());
+                        if (accepted.includes(userAns)) saScore += 3;
+                        else if (accepted.some(a => a.includes(userAns) || userAns.includes(a)) && userAns.length >= 2)
+                            saScore += 2;
+                    }
+                });
+                const total = mcqScore + saScore;
+                document.getElementById('liveScore').textContent = total;
+            };
+
+            // ========== SUBMIT ==========
+            window.submitWorksheet = function() {
+                if (worksheetSubmitted) return;
+                worksheetSubmitted = true;
+                stopTimer();
+                submitBtn.disabled = true;
+                startBtn.disabled = true;
+                let mcqScore = 0;
+                const mcqUserAnswers = [];
+                mcqQuestions.forEach((q, i) => {
+                    const selected = document.querySelector(`input[name="mcq${i}"]:checked`);
+                    const val = selected ? selected.value : '-';
+                    mcqUserAnswers.push(val);
+                    if (val === q.ans) mcqScore++;
+                });
+                let saScore = 0;
+                const saUserAnswers = [];
+                shortAnswerQuestions.forEach((q, i) => {
+                    const input = document.getElementById(`sa${i}`);
+                    const val = input ? input.value.trim() : '';
+                    saUserAnswers.push(val);
+                    const userAns = val.toLowerCase();
+                    const accepted = q.ans.map(a => a.toLowerCase());
+                    if (accepted.includes(userAns)) saScore += 3;
+                    else if (accepted.some(a => a.includes(userAns) || userAns.includes(a)) && userAns.length >= 2)
+                        saScore += 2;
+                });
+                const totalScore = mcqScore + saScore;
+                document.getElementById('liveScore').textContent = totalScore;
+                feedbackMsg.innerHTML =
+                    `✅ Submitted! MCQ: ${mcqScore}/20 &nbsp;|&nbsp; Short Answer: ${saScore}/30 &nbsp;|&nbsp; <strong>Total: ${totalScore}/50</strong>`;
+                downloadBtn.classList.remove('hidden');
+                document.querySelectorAll('input[type="radio"]').forEach(r => r.disabled = true);
+                document.querySelectorAll('.short-answer-input').forEach(inp => inp.disabled = true);
+                window._worksheetData = { mcqScore, saScore, totalScore, mcqUserAnswers, saUserAnswers, mcqQuestions,
+                    shortAnswerQuestions };
+            };
+
+            // ========== DOWNLOAD WORD REPORT ==========
+            window.downloadReport = function() {
+                if (!window._worksheetData) return;
+                const { mcqScore, saScore, totalScore, mcqUserAnswers, saUserAnswers, mcqQuestions,
+                shortAnswerQuestions } = window._worksheetData;
+                const reflectionText = document.getElementById('reflectionAnswer')?.value || '(no answer)';
+                const studentName = document.querySelector('.student-info-row .underline')?.textContent ||
+                    '______________________';
+                const studentClass = document.querySelectorAll('.student-info-row .underline')[1]?.textContent ||
+                    '__________';
+                const studentDate = document.querySelectorAll('.student-info-row .underline')[2]?.textContent ||
+                    '__________';
+
+                let mcqItemRows = '';
+                mcqQuestions.forEach((q, i) => {
+                    const userAns = mcqUserAnswers[i];
+                    const correct = (userAns === q.ans);
+                    mcqItemRows +=
+                        `<tr><td>${i+1}</td><td>${q.q}</td><td>${userAns}</td><td>${q.ans}</td><td style="color:${correct?'#1f6d3c':'#b33a3a'};">${correct?'✔ Correct':'✘ Incorrect'}</td></tr>`;
+                });
+                let saItemRows = '';
+                shortAnswerQuestions.forEach((q, i) => {
+                    const userAns = saUserAnswers[i];
+                    const acceptedAnswers = q.ans.join(' / ');
+                    const userLower = userAns.toLowerCase();
+                    const acceptedLower = q.ans.map(a => a.toLowerCase());
+                    let result = '✘ Incorrect (0)';
+                    if (acceptedLower.includes(userLower)) result = '✔ Correct (3)';
+                    else if (acceptedLower.some(a => a.includes(userLower) || userLower.includes(a)) && userLower
+                        .length >= 2) result = '⚠ Partial (2)';
+                    saItemRows +=
+                        `<tr><td>${i+21}</td><td>${q.q}</td><td>${userAns || '(blank)'}</td><td>${acceptedAnswers}</td><td>${result}</td></tr>`;
+                });
+
+                const gradeBand = totalScore >= 43 ? 'A (Excellent)' : totalScore >= 35 ? 'B (Good)' : totalScore >= 28 ?
+                    'C (Satisfactory)' : 'D (Needs Review)';
+                const descriptor = totalScore >= 43 ? 'Strong mastery of advanced grammar concepts.' : totalScore >= 35 ?
+                    'Solid understanding with minor gaps.' : totalScore >= 28 ?
+                    'Basic grasp — review key concepts.' : 'Re‑teach key grammar rules recommended.';
+
+                const docHTML = `
+        <html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'>
+        <head><meta charset="utf-8"><title>C1 Grammar Worksheet — Grading Report</title>
+        <style>
+          body { font-family: 'Times New Roman', serif; margin: 30px; line-height:1.5; }
+          h1, h2, h3 { color: #3a2c1b; border-bottom: 2px solid #b0976a; padding-bottom:5px; }
+          table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+          th { background: #e5d5b9; padding: 8px; border: 1px solid #b0976a; }
+          td { padding: 7px; border: 1px solid #dac9a8; vertical-align:top; }
+          .score-summary { font-size:1.2rem; font-weight:bold; margin:15px 0; }
+          .grade-box { background:#f4eadb; padding:14px; border-radius:12px; border:2px solid #b0976a; margin:15px 0; }
+    </style>
+</head>
+<body>
+    <h1>📄 C1 Advanced Grammar — Grading Report</h1>
+    <p><strong>Student Name:</strong> ${studentName} &nbsp;|&nbsp; <strong>Class:</strong> ${studentClass} &nbsp;|&nbsp;
+        <strong>Date:</strong> ${studentDate}</p>
+    <div class="score-summary">📊 Total Score: ${totalScore} / 50 (${Math.round(totalScore/50*100)}%)</div>
+    <p><strong>Section A (MCQ):</strong> ${mcqScore} / 20 &nbsp;|&nbsp; <strong>Section B (Short Answer):</strong>
+        ${saScore} / 30</p>
+    <div class="grade-box">
+        <strong>Grade Band:</strong> ${gradeBand}<br>
+        <strong>Descriptor:</strong> ${descriptor}
+    </div>
+    <h2>📋 MCQ — Item Analysis</h2>
+    <table><tr><th>#</th><th>Question</th><th>Your Answer</th><th>Correct</th><th>Result</th></tr>${mcqItemRows}</table>
+    <h2>📝 Short Answer — Item Analysis</h2>
+    <table><tr><th>#</th><th>Question</th><th>Your Answer</th><th>Accepted Answers</th><th>Result</th></tr>${saItemRows}</table>
+    <h2>💡 Analytical Reflection</h2>
+    <p><strong>Student Response:</strong> ${reflectionText}</p>
+    <p><em>Suggested Answer: "Very perfect" is wrong because 'perfect' is an absolute adjective — it cannot be graded. Use 'absolutely perfect' instead. Memory trick: If you can imagine a dimmer switch (gradable), use 'very'. If it's a light switch (on/off — absolute), use 'absolutely'.</em></p>
+    <h2>✅ ANSWER KEY REFERENCE</h2>
+    <p><strong>MCQ Key:</strong> ${mcqQuestions.map((q,i)=>`${i+1}=${q.ans}`).join(', ')}</p>
+    <p><strong>Short Answer Key:</strong> ${shortAnswerQuestions.map((q,i)=>`${i+21}=${q.ans.join(' / ')}`).join('; ')}</p>
+    <p><em>Generated by C1 Advanced Grammar Worksheet Tool</em></p>
+</body></html>`;
+
+const blob = new Blob([docHTML], { type: 'application/msword' });
+const url = URL.createObjectURL(blob);
+const a = document.createElement('a');
+a.href = url;
+a.download = 'C1_Grammar_Worksheet_Report.doc';
+document.body.appendChild(a);
+a.click();
+document.body.removeChild(a);
+URL.revokeObjectURL(url);
+};
+
+// initial state
+submitBtn.disabled = true;
+document.getElementById('liveScore').textContent = '0';
+})();
+</script>
+</body>
+</html>
